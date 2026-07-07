@@ -213,9 +213,6 @@ Veeam BR Stats  ●  Warning
 └─ REPO - Cloud Connect ........  8 %  ⛔ unter Critical (10 %)
 ```
 
-> Möchtest du einen echten Screenshot einbinden, lege ihn z. B. unter `docs/prtg-dashboard.png`
-> ab und verlinke ihn hier: `![PRTG Dashboard](docs/prtg-dashboard.png)`.
-
 ## Fehlerbehandlung & Debugging
 
 - Tritt ein unerwarteter Fehler auf, gibt das Skript ein PRTG-XML mit `<error>1</error>` und
